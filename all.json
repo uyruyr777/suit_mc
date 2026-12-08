@@ -1,7 +1,7 @@
 {
-  "head": ["bsndan", "christmas hat", "karou"],
+  "head": ["bsndan", "christmas hat", "crown pf", "karou"],
   "bodies": ["christmas sweater", "mika", "plashch", "rubaha"],
   "legs": ["bruks", "home l"],
   "shoes": ["buts", "king buts"],
-  "warp": ["steve"]
+  "warp": ["pf", "steve"]
 }
