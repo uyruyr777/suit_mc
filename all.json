@@ -1,7 +1,7 @@
 {
-  "head": ["bsndan", "christmas hat", "crown pf", "karou"],
-  "bodies": ["christmas sweater", "mika", "plashch", "rubaha"],
-  "legs": ["bruks", "home l"],
-  "shoes": ["buts", "king buts"],
+  "head": ["bsndan", "christmas hat", "crown pf", "fashionista costume hat", "karou"],
+  "bodies": ["christmas sweater", "fashionista suit jacket", "mika", "plashch", "rubaha"],
+  "legs": ["bruks", "fashionista suit pants", "home l"],
+  "shoes": ["buts", "fashionista suit boots", "king buts"],
   "warp": ["pf", "steve"]
 }
